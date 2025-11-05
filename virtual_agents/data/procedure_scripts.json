@@ -1,0 +1,15 @@
+{
+  "cataract": {
+    "pre": "Hello {name}, this is your nurse calling 7 days before your cataract surgery. Please stop blood thinners and arrange a driver on the day of surgery.",
+    "post": "Hi {name}, this is your follow-up call after your cataract procedure. Are you experiencing any redness, pain, or vision changes?"
+  },
+  "lens_implant": {
+    "pre": "Hi {name}, your lens implant is scheduled in a week. Please use your pre-op eye drops starting tomorrow.",
+    "post": "Hi {name}, just checking in post-procedure. Remember to avoid rubbing your eyes and follow your drop schedule."
+  },
+  "lasik": {
+    "pre": "Hello {name}, your LASIK procedure is coming up soon. Avoid makeup and contact lenses for 48 hours prior.",
+    "post": "Hi {name}, your follow-up call: how are your eyes feeling? Any dryness or blurriness?"
+  }
+}
+
